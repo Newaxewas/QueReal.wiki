@@ -1,19 +1,32 @@
-# Personal tasks
+# Personal quests
 
 ## Functions
 
 - User
   - Register
   - Login
-- Task
+- Quest
   - Create
   - View
   - View list
-  - Set progres
+  - Set progress
   - Edit
   - Delete
 
-# Friend tasks
+## Requirements
+
+User register and login with email and password (minimal length 8).
+
+Quest should consist of name and items. Item has name and has complition progress (in %).  
+
+Quest should show total progres. When total progress reach 100%, "Approve complition" button should be shown. After approve progress can't be changed.
+
+Quest list should be ordered by last update date time.
+
+User can edit/delete/view only personal quests.
+
+
+# Friend quests
 
 ## Functions
 
@@ -24,10 +37,10 @@
   - Search friends
   - Add friend to favorite
   - Remove friend from favorite
-- Task
-  - Assign task
+- Quest
+  - Assign to friend
 
-# Group tasks
+# Group quests
 
 ## Functions
 
@@ -39,5 +52,5 @@
 - User
   - Join group
   - Leave group
-- Task
-  - Assign task to group
+- Quest
+  - Assign to group
