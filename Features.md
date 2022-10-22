@@ -1,0 +1,1 @@
+Here will be described feature requirements and scope.
