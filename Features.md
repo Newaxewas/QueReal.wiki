@@ -1,6 +1,6 @@
 # Personal tasks
 
-In scope of this feature next functionality should be added:
+## Functions
 
 - User
   - Register
@@ -13,4 +13,31 @@ In scope of this feature next functionality should be added:
   - Edit
   - Delete
 
-  
+# Friend tasks
+
+## Functions
+
+- User
+  - Add friend
+  - Remove friend
+  - Friend list
+  - Search friends
+  - Add friend to favorite
+  - Remove friend from favorite
+- Task
+  - Assign task
+
+# Group tasks
+
+## Functions
+
+- Group
+  - Create
+  - Delete
+  - Invite user
+  - Remove user
+- User
+  - Join group
+  - Leave group
+- Task
+  - Assign task to group
