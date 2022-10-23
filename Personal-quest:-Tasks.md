@@ -1,13 +1,23 @@
+# Shared setup
+
+- Db context (inherit Identity context)
+- Add generic repository and base model
+- Db service winth next methods:
+  - Init DB (should apply migrations)
+  - Save changes
+- Add and register save changes filter
+- Setup project startup (Program.cs)
+
 # User base functions
 
 Should be added:
 - User model (for identity)
-- Db context (inherit Identity context)
 - User service with next functions:
   - Login
   - Register
   - Logout
 - User controller with same methods
+- Register authorize filter globaly
 - Login and register pages
 
 # Quest base functions
