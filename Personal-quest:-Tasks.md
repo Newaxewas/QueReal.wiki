@@ -1,6 +1,7 @@
 # Shared setup
 
 - Db context (inherit Identity context)
+- User model (for identity)
 - Add generic repository and base model
 - Db service winth next methods:
   - Init DB (should apply migrations)
@@ -12,7 +13,6 @@
 # User base functions
 
 Should be added:
-- User model (for identity)
 - User service with next functions:
   - Login
   - Register
