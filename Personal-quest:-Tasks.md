@@ -6,6 +6,7 @@
   - Init DB (should apply migrations)
   - Save changes
 - Add and register save changes filter
+- Add DI extesnions
 - Setup project startup (Program.cs)
 
 # User base functions
