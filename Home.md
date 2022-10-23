@@ -1,1 +1,1 @@
-Welcome to the QueReal wiki!
+**Wiki content was migrated to issues as it should be**
