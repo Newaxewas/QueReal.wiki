@@ -1,1 +1,1 @@
-**Wiki content was migrated to issues as it should be**
+**Feateures and tasks was migrated to issues as it should be from start**
